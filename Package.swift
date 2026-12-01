@@ -23,13 +23,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "DittoSwift",
-            url: "https://software.ditto.live/cocoa/DittoSwift/4.14.8-preview-2/dist/DittoSwift.xcframework.zip",
-            checksum: "3d5ac32fcace9853aefbb98a7e72a660ab701d6693a437af54f5f07772e9a584"
+            url: "https://software.ditto.live/cocoa/DittoSwift/4.14.8-rc.1/dist/DittoSwift.xcframework.zip",
+            checksum: "11102c13aee15f4fa2db5f174e22a5270f4dbc5397989af8459011bc8114007d"
         ),
         .binaryTarget(
             name: "DittoObjC",
-            url: "https://software.ditto.live/cocoa/DittoObjC/4.14.8-preview-2/dist/DittoObjC.xcframework.zip",
-            checksum: "7639f05bedd11b78ba2c5ae563f04c153d1dbe93cde8d299a10ea616b707b57e"
+            url: "https://software.ditto.live/cocoa/DittoObjC/4.14.8-rc.1/dist/DittoObjC.xcframework.zip",
+            checksum: "85a75aa95c8f2e0788bb472b47fb01ea7b964a2eec6bef293c0df03e6c1f6821"
         ),
     ]
 )
