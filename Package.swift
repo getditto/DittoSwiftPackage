@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DittoSwift",
-            url: "https://software.ditto.live/swift/DittoSwift/5.3.0-rc.4/dist/DittoSwift.xcframework.zip",
-            checksum: "c370de82c8a7dad7c5c0140a489b0452b167cb4b53712e92dc4397ed474350e3"
+            url: "https://software.ditto.live/swift/DittoSwift/5.4.0-dev-weekly.20261206.3507/dist/DittoSwift.xcframework.zip",
+            checksum: "e988628cf146a9aa068cef8cf7dc152f3c36ba0192cb2e6c228298566131a40e"
         )
     ]
 )
