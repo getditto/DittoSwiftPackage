@@ -1,4 +1,4 @@
-// swift-tools-version: 6.2
+// swift-tools-version:6.0
 
 import PackageDescription
 
@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DittoSwift",
-            url: "https://software.ditto.live/swift/DittoSwift/5.4.0-preview.1/dist/DittoSwift.xcframework.zip",
-            checksum: "53e5b00e089e2e030119916c3fbd1af135e2cc68af5d8cf1946b13e6c3835868"
+            url: "https://software.ditto.live/swift/DittoSwift/5.1.1-rc.4/dist/DittoSwift.xcframework.zip",
+            checksum: "f9f978a14a9f48b6defd448c3d2b25b92d4d458f3742c7b733a71e8ce488157d"
         )
     ]
 )
